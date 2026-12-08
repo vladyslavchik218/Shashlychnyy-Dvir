@@ -6081,6 +6081,13 @@ main {
     transition: all 0.3s ease;
 }
 
+.delivery-card:only-child {
+    grid-column: 1 / -1;
+    justify-self: center;
+    width: 100%;
+    max-width: 560px;
+}
+
 .delivery-card:hover {
     border-color: var(--accent-fire);
     transform: translateY(-4px);
