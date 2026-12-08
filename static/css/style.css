@@ -4123,14 +4123,6 @@ button, .category-item, .product-card {
     }
 }
 
-/* Retina displays optimization */
-@media (-webkit-min-device-pixel-ratio: 2), (min-resolution: 192dpi) {
-    .hero-background {
-        background-image: url('../images/first-photo.jpg.png');
-        background-size: cover;
-    }
-}
-
 /* Landscape mobile devices */
 @media (max-height: 500px) and (orientation: landscape) {
     .main-content {
@@ -6087,6 +6079,13 @@ main {
     border: 1px solid var(--border-color);
     border-radius: 16px;
     transition: all 0.3s ease;
+}
+
+.delivery-card:only-child {
+    grid-column: 1 / -1;
+    justify-self: center;
+    width: 100%;
+    max-width: 560px;
 }
 
 .delivery-card:hover {
