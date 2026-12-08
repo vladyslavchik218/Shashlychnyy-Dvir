@@ -446,8 +446,8 @@ const products = {
         id: 'lavash-uwu',
         name: 'Вірменський лаваш',
         description: 'Смачний лаваш для шашлику',
-        pricePerUnit: 25,
-        pricePer125g: 25,
+        pricePerUnit: 20,
+        pricePer125g: 20,
         unitWeight: 125,
         isPerPiece: true,
         image: '/static/images/lavash-NEW.jpg',
@@ -790,15 +790,15 @@ const products = {
 
 // Sauces data
 const sauces = [
-    { id: 'garlic', name: 'Часниковий', price50g: 35, price100g: 60, image: '/static/images/sauce-ketchup.jpg' },
-    { id: 'spicy', name: 'Гострий', price50g: 35, price100g: 60, image: '/static/images/sauce-spicy.jpg' },
-    { id: 'curry', name: 'Карі', price50g: 35, price100g: 60, image: '/static/images/sauce-curry.jpg' },
-    { id: 'lingonberry', name: 'Брусничний', price50g: 35, price100g: 60, image: '/static/images/sauce-lingonberry.jpg' },
-    { id: 'tartar', name: 'Тартар', price50g: 35, price100g: 60, image: '/static/images/sauce-tartar.jpg' },
-    { id: 'signature', name: 'Фірмовий', price50g: 35, price100g: 60, image: '/static/images/sauce-signature.jpg' },
-    { id: 'cheese', name: 'Сирний', price50g: 35, price100g: 60, image: '/static/images/sauce-cheese.jpg' },
-    { id: 'mustard', name: 'Французька гірчиця', price50g: 35, price100g: 60, image: '/static/images/sauce-mustard.jpg' },
-    { id: 'sweet-chili', name: 'Солодкий чилі', price50g: 35, price100g: 60, image: '/static/images/sauce-mustard-correct.jpg' }
+    { id: 'garlic', name: 'Часниковий', price50g: 40, price100g: 70, image: '/static/images/sauce-ketchup.jpg' },
+    { id: 'spicy', name: 'Гострий', price50g: 40, price100g: 70, image: '/static/images/sauce-spicy.jpg' },
+    { id: 'curry', name: 'Карі', price50g: 40, price100g: 70, image: '/static/images/sauce-curry.jpg' },
+    { id: 'lingonberry', name: 'Брусничний', price50g: 40, price100g: 70, image: '/static/images/sauce-lingonberry.jpg' },
+    { id: 'tartar', name: 'Тартар', price50g: 40, price100g: 70, image: '/static/images/sauce-tartar.jpg' },
+    { id: 'signature', name: 'Фірмовий', price50g: 40, price100g: 70, image: '/static/images/sauce-signature.jpg' },
+    { id: 'cheese', name: 'Сирний', price50g: 40, price100g: 70, image: '/static/images/sauce-cheese.jpg' },
+    { id: 'mustard', name: 'Французька гірчиця', price50g: 40, price100g: 70, image: '/static/images/sauce-mustard.jpg' },
+    { id: 'sweet-chili', name: 'Солодкий чилі', price50g: 40, price100g: 70, image: '/static/images/sauce-mustard-correct.jpg' }
 ];
 
 // Add quantity property to cart items
