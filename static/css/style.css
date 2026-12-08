@@ -4123,14 +4123,6 @@ button, .category-item, .product-card {
     }
 }
 
-/* Retina displays optimization */
-@media (-webkit-min-device-pixel-ratio: 2), (min-resolution: 192dpi) {
-    .hero-background {
-        background-image: url('../images/first-photo.jpg.png');
-        background-size: cover;
-    }
-}
-
 /* Landscape mobile devices */
 @media (max-height: 500px) and (orientation: landscape) {
     .main-content {
