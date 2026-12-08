@@ -315,7 +315,7 @@ const products = {
         description: 'Шашлик з свинного ошийка 2кг, Шашлик курячий 1кг, Ковбаски 1кг, Реберця 500г, Картопля по-селянськи 1.5кг, Овочі печені 1кг, Лаваш 5 шт, Соус',
         price: 4910,
         originalPrice: 7300,
-        image: '/static/images/set-10 NEW.jpg',
+        image: '/static/images/set-10 NEW.JPG',
         badges: ['new'],
         category: 'sets'
     },

@@ -1065,8 +1065,10 @@ function createBasketItem(item, index) {
     // Calculate item total
     const itemTotal = Math.round(itemPrice * item.quantity);
 
-    // Get weight display - multiply by quantity to show total weight
-    const weightDisplay = item.weight ? `${item.weight * item.quantity}г` : '';
+    // Get weight display - multiply by quantity to show total weight; drinks show their volume
+    const weightDisplay = item.category === 'drinks'
+        ? (item.volume || '')
+        : (item.weight ? `${item.weight * item.quantity}г` : '');
 
     // Get description
     const description = item.description || '';
@@ -1177,6 +1179,9 @@ function updateSummary() {
     document.getElementById('items-count').textContent = `Товари (${itemCount})`;
     document.getElementById('subtotal').textContent = `${subtotal} грн`;
     document.getElementById('total-final').textContent = `${subtotal} грн`;
+
+    const cartBadge = document.getElementById('cart-badge');
+    if (cartBadge) cartBadge.textContent = itemCount;
 }
 
 function showEmptyBasket() {
@@ -1352,7 +1357,9 @@ function confirmOrder() {
         let itemText = `• ${item.name}`;
 
         // Додаємо вагу для звичайних товарів
-        if (item.type !== 'sauce' && item.weight) {
+        if (item.category === 'drinks') {
+            if (item.volume) itemText += ` (${item.volume})`;
+        } else if (item.type !== 'sauce' && item.weight) {
             itemText += ` (${item.weight}г)`;
         }
 
