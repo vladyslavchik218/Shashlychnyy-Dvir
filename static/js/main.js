@@ -292,8 +292,8 @@ const products = {
     'set-4-persons': {
         id: 'set-4-persons',
         name: 'Сет на 4 особи',
-        description: 'Шашлик 600г, Ребра 500г, Овочі печені 500г, Картопля печена 600г, Лаваш 2 шт, Соус 100г',
-        price: 1475,
+        description: 'Шашлик 600г, Ребра 500г, Картопля печена 600г, Лаваш 2 шт, Соус 100г',
+        price: 1175,
         originalPrice: 1250,
         image: '/static/images/4-set.jpg',
         badges: ['hit'],
@@ -302,8 +302,8 @@ const products = {
     'set-6-persons': {
         id: 'set-6-persons',
         name: 'Сет на 6 осіб',
-        description: 'Шашлик 1кг, Ребра 600г, Ковбаски 600г, Овочі печені 700г, Картопля печена 1кг, Лаваш 3 шт, Соус 200г',
-        price: 2580,
+        description: 'Шашлик 1кг, Ребра 600г, Ковбаски 600г, Картопля печена 1кг, Лаваш 3 шт, Соус 200г',
+        price: 2160,
         originalPrice: 4100,
         image: '/static/images/set-6-NEW.jpg',
         badges: ['popular'],
@@ -312,8 +312,8 @@ const products = {
     'set-10-persons': {
         id: 'set-10-persons',
         name: 'Сет на 10 осіб',
-        description: 'Шашлик з свинного ошийка 2кг, Шашлик курячий 1кг, Ковбаски 1кг, Реберця 500г, Картопля по-селянськи 1.5кг, Овочі печені 1кг, Лаваш 5 шт, Соус',
-        price: 4910,
+        description: 'Шашлик з свинного ошийка 2кг, Шашлик курячий 1кг, Ковбаски 1кг, Реберця 500г, Картопля по-селянськи 1.5кг, Лаваш 5 шт, Соус',
+        price: 4310,
         originalPrice: 7300,
         image: '/static/images/set-10 NEW.jpg',
         badges: ['new'],
@@ -344,7 +344,8 @@ const products = {
         price: 330,
         image: '/static/images/chicken-box.jpg',
         badges: ['new'],
-        category: 'box'
+        category: 'box',
+        outOfStock: true
     },
     'box-ribs': {
         id: 'box-ribs',
@@ -389,7 +390,8 @@ const products = {
         isPerPiece: true,
         image: '/static/images/chicken-thigh.jpg',
         badges: [],
-        category: 'shashlik'
+        category: 'shashlik',
+        outOfStock: true
     },
 
     'pork-ribs': {
@@ -416,7 +418,8 @@ const products = {
         isPerPiece: true,
         image: '/static/images/grilled-vegetables.jpg',
         badges: ['veg'],
-        category: 'sides'
+        category: 'sides',
+        outOfStock: true
     },
     'baked-potatoes': {
         id: 'baked-potatoes',
@@ -464,7 +467,8 @@ const products = {
         isPerPiece: true,
         image: '/static/images/pertsi.jpg',
         badges: ['veg'],
-        category: 'grill'
+        category: 'grill',
+        outOfStock: true
     },
     'mushrooms': {
         id: 'mushrooms',
@@ -476,7 +480,8 @@ const products = {
         isPerPiece: true,
         image: '/static/images/mushroom.jpg',
         badges: ['veg'],
-        category: 'grill'
+        category: 'grill',
+        outOfStock: true
     },
     'zucchini': {
         id: 'zucchini',
@@ -488,7 +493,8 @@ const products = {
         isPerPiece: true,
         image: '/static/images/kabachki.jpg',
         badges: ['veg'],
-        category: 'grill'
+        category: 'grill',
+        outOfStock: true
     },
     'cherry-tomatoes': {
         id: 'cherry-tomatoes',
@@ -500,7 +506,8 @@ const products = {
         isPerPiece: true,
         image: '/static/images/tomato.jpg',
         badges: ['veg'],
-        category: 'grill'
+        category: 'grill',
+        outOfStock: true
     },
     'corn': {
         id: 'corn',
@@ -512,7 +519,8 @@ const products = {
         isPerPiece: true,
         image: '/static/images/corn.jpg',
         badges: ['veg'],
-        category: 'grill'
+        category: 'grill',
+        outOfStock: true
     },
     'pork-chop': {
         id: 'pork-chop',
@@ -1299,6 +1307,11 @@ function addToCartDirect(productId) {
     const product = products[productId];
     if (!product) return;
 
+    if (product.outOfStock) {
+        showNotification('Немає в наявності');
+        return;
+    }
+
     // Get current quantity from the display
     const quantityElement = document.getElementById(`quantity-${productId}`);
     const currentQuantity = quantityElement ? parseInt(quantityElement.textContent) : 1;
@@ -1845,7 +1858,40 @@ document.addEventListener('DOMContentLoaded', function() {
     addUnitLabelsToProductCards();
     updateAllCardPrices();
     convertToSimpleProductCards();
+    markOutOfStockCards();
 });
+
+// Mark cards of unavailable products (seasonal items, out of stock)
+function markOutOfStockCards() {
+    Object.values(products).forEach(product => {
+        if (!product.outOfStock) return;
+
+        const priceElement = document.getElementById(`price-${product.id}`);
+        const card = priceElement ? priceElement.closest('.product-card') : null;
+        if (!card) return;
+
+        card.classList.add('out-of-stock');
+
+        let badgesContainer = card.querySelector('.product-badges');
+        if (!badgesContainer) {
+            badgesContainer = document.createElement('div');
+            badgesContainer.className = 'product-badges';
+            const productImage = card.querySelector('.product-image');
+            if (productImage) {
+                productImage.appendChild(badgesContainer);
+            }
+        }
+        const badge = document.createElement('span');
+        badge.className = 'badge out-of-stock';
+        badge.textContent = 'Немає в наявності';
+        badgesContainer.appendChild(badge);
+
+        card.querySelectorAll('.quantity-btn-new, .want-btn-new').forEach(btn => {
+            btn.disabled = true;
+            btn.classList.add('disabled');
+        });
+    });
+}
 
 // Add "за 100г" labels to all product cards
 function addUnitLabelsToProductCards() {

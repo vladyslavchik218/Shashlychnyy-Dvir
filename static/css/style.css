@@ -1413,6 +1413,23 @@ button, .category-item, .product-card {
     color: var(--white);
 }
 
+.badge.out-of-stock {
+    background: #7A7A7A;
+    color: var(--white);
+}
+
+.product-card.out-of-stock .product-image img {
+    filter: grayscale(0.9);
+    opacity: 0.55;
+}
+
+.product-card.out-of-stock .quantity-btn-new,
+.product-card.out-of-stock .want-btn-new {
+    opacity: 0.4;
+    cursor: not-allowed;
+    pointer-events: none;
+}
+
 /* Sauce cards footer specific styles */
 .product-card[data-category="sauces"] .product-footer {
     display: flex;
