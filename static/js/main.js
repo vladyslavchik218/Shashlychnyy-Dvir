@@ -285,7 +285,7 @@ const products = {
         description: 'Шашлик свинний 400г, Ковбаски 300г, Картопля печена 500г, Лаваш 1 шт, Соус 50г',
         price: 725,
         originalPrice: 1250,
-        image: '/static/images/set-2NEW.jpg',
+        image: '/static/images/set-2NEW.webp',
         badges: ['hit'],
         category: 'sets'
     },
@@ -295,7 +295,7 @@ const products = {
         description: 'Шашлик 600г, Ребра 500г, Картопля печена 600г, Лаваш 2 шт, Соус 100г',
         price: 1175,
         originalPrice: 1250,
-        image: '/static/images/4-set.jpg',
+        image: '/static/images/4-set.webp',
         badges: ['hit'],
         category: 'sets'
     },
@@ -305,7 +305,7 @@ const products = {
         description: 'Шашлик 1кг, Ребра 600г, Ковбаски 600г, Картопля печена 1кг, Лаваш 3 шт, Соус 200г',
         price: 2160,
         originalPrice: 4100,
-        image: '/static/images/set-6-NEW.jpg',
+        image: '/static/images/set-6-NEW.webp',
         badges: ['popular'],
         category: 'sets'
     },
@@ -315,7 +315,7 @@ const products = {
         description: 'Шашлик з свинного ошийка 2кг, Шашлик курячий 1кг, Ковбаски 1кг, Реберця 500г, Картопля по-селянськи 1.5кг, Лаваш 5 шт, Соус',
         price: 4310,
         originalPrice: 7300,
-        image: '/static/images/set-10 NEW.JPG',
+        image: '/static/images/set-10 NEW.webp',
         badges: ['new'],
         category: 'sets'
     },
@@ -324,7 +324,7 @@ const products = {
         name: 'Бокс із шашликом зі свиного ошийка',
         description: 'Шашлик 250г, Картопля печена 200г, Соус 50г, Лаваш',
         price: 340,
-        image: '/static/images/pig-box-shahluk.jpg',
+        image: '/static/images/pig-box-shahluk.webp',
         badges: ['hit'],
         category: 'box'
     },
@@ -333,7 +333,7 @@ const products = {
         name: 'Бокс із ковбасками',
         description: 'Ковбаски свинні 250г, Картопля печена 200г, Соус 50г, Лаваш',
         price: 260,
-        image: '/static/images/sosiski-box.jpg',
+        image: '/static/images/sosiski-box.webp',
         badges: ['popular'],
         category: 'box'
     },
@@ -342,7 +342,7 @@ const products = {
         name: 'Бокс із курячим шашликом',
         description: 'Шашлик 250г, Картопля 200г, Соус 50г, Лаваш',
         price: 330,
-        image: '/static/images/chicken-box.jpg',
+        image: '/static/images/chicken-box.webp',
         badges: ['new'],
         category: 'box',
         outOfStock: true
@@ -352,7 +352,7 @@ const products = {
         name: 'Бокс з реберцями',
         description: 'Ребра свинні 300г, Картопля печена 200г, Соус 50г, Лаваш',
         price: 340,
-        image: '/static/images/box-rebra2.jpg',
+        image: '/static/images/box-rebra2.webp',
         badges: ['popular'],
         category: 'box'
     },
@@ -364,7 +364,7 @@ const products = {
         pricePer100g: 90,
         unitWeight: 100,
         isPerPiece: true,
-        image: '/static/images/svunnuy-oshuyok.jpg',
+        image: '/static/images/svunnuy-oshuyok.webp',
         badges: ['hit'],
         category: 'shashlik'
     },
@@ -376,7 +376,7 @@ const products = {
         pricePer100g: 85,
         unitWeight: 100,
         isPerPiece: true,
-        image: '/static/images/chicken-fillet.jpg',
+        image: '/static/images/chicken-fillet.webp',
         badges: [],
         category: 'shashlik'
     },
@@ -388,7 +388,7 @@ const products = {
         pricePer100g: 80,
         unitWeight: 100,
         isPerPiece: true,
-        image: '/static/images/chicken-thigh.jpg',
+        image: '/static/images/chicken-thigh.webp',
         badges: [],
         category: 'shashlik',
         outOfStock: true
@@ -402,7 +402,7 @@ const products = {
         pricePer100g: 75,
         unitWeight: 100,
         isPerPiece: true,
-        image: '/static/images/rebra-svuni.jpg',
+        image: '/static/images/rebra-svuni.webp',
         badges: ['popular'],
         category: 'shashlik'
     },
@@ -416,7 +416,7 @@ const products = {
         pricePer100g: 60,
         unitWeight: 100,
         isPerPiece: true,
-        image: '/static/images/grilled-vegetables.jpg',
+        image: '/static/images/grilled-vegetables.webp',
         badges: ['veg'],
         category: 'sides',
         outOfStock: true
@@ -429,7 +429,7 @@ const products = {
         pricePer100g: 25,
         unitWeight: 100,
         isPerPiece: true,
-        image: '/static/images/potato.jpg',
+        image: '/static/images/potato.webp',
         badges: [],
         category: 'sides'
     },
@@ -441,7 +441,7 @@ const products = {
         pricePer100g: 15,
         unitWeight: 100,
         isPerPiece: true,
-        image: '/static/images/tsibylya-marynovana.jpg',
+        image: '/static/images/tsibylya-marynovana.webp',
         badges: [],
         category: 'sides'
     },
@@ -453,7 +453,7 @@ const products = {
         pricePer125g: 20,
         unitWeight: 125,
         isPerPiece: true,
-        image: '/static/images/lavash-NEW.jpg',
+        image: '/static/images/lavash-NEW.webp',
         badges: [],
         category: 'sides'
     },
@@ -465,7 +465,7 @@ const products = {
         pricePer100g: 60,
         unitWeight: 100,
         isPerPiece: true,
-        image: '/static/images/pertsi.jpg',
+        image: '/static/images/pertsi.webp',
         badges: ['veg'],
         category: 'grill',
         outOfStock: true
@@ -478,7 +478,7 @@ const products = {
         pricePer100g: 60,
         unitWeight: 100,
         isPerPiece: true,
-        image: '/static/images/mushroom.jpg',
+        image: '/static/images/mushroom.webp',
         badges: ['veg'],
         category: 'grill',
         outOfStock: true
@@ -491,7 +491,7 @@ const products = {
         pricePer100g: 60,
         unitWeight: 100,
         isPerPiece: true,
-        image: '/static/images/kabachki.jpg',
+        image: '/static/images/kabachki.webp',
         badges: ['veg'],
         category: 'grill',
         outOfStock: true
@@ -504,7 +504,7 @@ const products = {
         pricePer100g: 60,
         unitWeight: 100,
         isPerPiece: true,
-        image: '/static/images/tomato.jpg',
+        image: '/static/images/tomato.webp',
         badges: ['veg'],
         category: 'grill',
         outOfStock: true
@@ -517,7 +517,7 @@ const products = {
         pricePer100g: 60,
         unitWeight: 100,
         isPerPiece: true,
-        image: '/static/images/corn.jpg',
+        image: '/static/images/corn.webp',
         badges: ['veg'],
         category: 'grill',
         outOfStock: true
@@ -530,7 +530,7 @@ const products = {
         pricePer100g: 75,
         unitWeight: 100,
         isPerPiece: true,
-        image: '/static/images/kostutsya.jpg',
+        image: '/static/images/kostutsya.webp',
         badges: [],
         category: 'shashlik'
     },
@@ -543,7 +543,7 @@ const products = {
         pricePer100g: 60,
         unitWeight: 100,
         isPerPiece: true,
-        image: '/static/images/kovbasku.jpg',
+        image: '/static/images/kovbasku.webp',
         badges: [],
         category: 'shashlik'
     },
@@ -554,7 +554,7 @@ const products = {
         description: 'Натуральний вишневий сік 1 л',
         price: 108,
         volume: '1 л',
-        image: '/static/images/cherry-1L.jpg',
+        image: '/static/images/cherry-1L.webp',
         badges: [],
         category: 'drinks',
         subcategory: 'juices'
@@ -565,7 +565,7 @@ const products = {
         description: 'Натуральний мульти-фруктовий сік 1 л',
         price: 108,
         volume: '1 л',
-        image: '/static/images/multi-1L.jpg',
+        image: '/static/images/multi-1L.webp',
         badges: [],
         category: 'drinks',
         subcategory: 'juices'
@@ -576,7 +576,7 @@ const products = {
         description: 'Натуральний томатний сік 1 л',
         price: 108,
         volume: '1 л',
-        image: '/static/images/tomato-1L.jpg',
+        image: '/static/images/tomato-1L.webp',
         badges: [],
         category: 'drinks',
         subcategory: 'juices'
@@ -587,7 +587,7 @@ const products = {
         description: 'Натуральний вишневий сік 0.5 л',
         price: 59,
         volume: '0.5 л',
-        image: '/static/images/cherry-0.5.jpg',
+        image: '/static/images/cherry-0.5.webp',
         badges: [],
         category: 'drinks',
         subcategory: 'juices'
@@ -598,7 +598,7 @@ const products = {
         description: 'Натуральний мульти-фруктовий сік 0.5 л',
         price: 59,
         volume: '0.5 л',
-        image: '/static/images/multi-0.5.jpg',
+        image: '/static/images/multi-0.5.webp',
         badges: [],
         category: 'drinks',
         subcategory: 'juices'
@@ -609,7 +609,7 @@ const products = {
         description: 'Натуральний томатний сік 0.5 л',
         price: 59,
         volume: '0.5 л',
-        image: '/static/images/tomato-0.5.jpg',
+        image: '/static/images/tomato-0.5.webp',
         badges: [],
         category: 'drinks',
         subcategory: 'juices'
@@ -620,7 +620,7 @@ const products = {
         description: 'Традиційний український квас 0,5 л',
         price: 30,
         volume: '0.5 л',
-        image: '/static/images/kvas.jpg',
+        image: '/static/images/kvas.webp',
         badges: ['popular'],
         category: 'drinks',
         subcategory: 'draft'
@@ -631,7 +631,7 @@ const products = {
         description: 'Традиційний український квас 1 л',
         price: 60,
         volume: '1 л',
-        image: '/static/images/kvas.jpg',
+        image: '/static/images/kvas.webp',
         badges: ['popular'],
         category: 'drinks',
         subcategory: 'draft'
@@ -642,7 +642,7 @@ const products = {
         description: 'Освіжаючий мохіто 0,5 л',
         price: 30,
         volume: '0.5 л',
-        image: '/static/images/moxito.jpg',
+        image: '/static/images/moxito.webp',
         badges: ['hit'],
         category: 'drinks',
         subcategory: 'draft'
@@ -653,7 +653,7 @@ const products = {
         description: 'Освіжаючий мохіто 1 л',
         price: 69,
         volume: '1 л',
-        image: '/static/images/moxito.jpg',
+        image: '/static/images/moxito.webp',
         badges: ['hit'],
         category: 'drinks',
         subcategory: 'draft'
@@ -665,7 +665,7 @@ const products = {
         description: 'Традиційний український квас',
         price: 30,
         volume: '0.5 л',
-        image: '/static/images/kvas.jpg',
+        image: '/static/images/kvas.webp',
         badges: ['popular'],
         category: 'drinks',
         subcategory: 'draft'
@@ -676,7 +676,7 @@ const products = {
         description: 'Освіжаючий мохіто',
         price: 30,
         volume: '0.5 л',
-        image: '/static/images/moxito.jpg',
+        image: '/static/images/moxito.webp',
         badges: ['hit'],
         category: 'drinks',
         subcategory: 'draft'
@@ -688,7 +688,7 @@ const products = {
         description: 'Coca-Cola Zero 0,5 л',
         price: 37,
         volume: '0.5 л',
-        image: '/static/images/cola-zero.jpg',
+        image: '/static/images/cola-zero.webp',
         badges: [],
         category: 'drinks',
         subcategory: 'carbonated'
@@ -699,7 +699,7 @@ const products = {
         description: 'Coca-Cola 0,5 л',
         price: 37,
         volume: '0.5 л',
-        image: '/static/images/cola-0.5.jpg',
+        image: '/static/images/cola-0.5.webp',
         badges: [],
         category: 'drinks',
         subcategory: 'carbonated'
@@ -710,7 +710,7 @@ const products = {
         description: 'Coca-Cola 1,25 л',
         price: 62,
         volume: '1.25 л',
-        image: '/static/images/cola-1.25.jpg',
+        image: '/static/images/cola-1.25.webp',
         badges: [],
         category: 'drinks',
         subcategory: 'carbonated'
@@ -722,7 +722,7 @@ const products = {
         description: 'Pepsi 0,5 л',
         price: 35,
         volume: '0.5 л',
-        image: '/static/images/pepsi-0.5.jpg',
+        image: '/static/images/pepsi-0.5.webp',
         badges: [],
         category: 'drinks',
         subcategory: 'carbonated'
@@ -733,7 +733,7 @@ const products = {
         description: 'Pepsi 0,7 л',
         price: 41,
         volume: '0.7 л',
-        image: '/static/images/pepsi-0.75.jpg',
+        image: '/static/images/pepsi-0.75.webp',
         badges: [],
         category: 'drinks',
         subcategory: 'carbonated'
@@ -744,7 +744,7 @@ const products = {
         description: 'Pepsi 1,25 л',
         price: 59,
         volume: '1.25 л',
-        image: '/static/images/pepsi-1.25L.jpg',
+        image: '/static/images/pepsi-1.25L.webp',
         badges: [],
         category: 'drinks',
         subcategory: 'carbonated'
@@ -755,7 +755,7 @@ const products = {
         description: 'Pepsi 0,3 л скло',
         price: 43,
         volume: '0.3 л',
-        image: '/static/images/pepsi-glass.jpg',
+        image: '/static/images/pepsi-glass.webp',
         badges: [],
         category: 'drinks',
         subcategory: 'carbonated'
@@ -767,7 +767,7 @@ const products = {
         description: 'Lipton Персик 0,5 л',
         price: 35,
         volume: '0.5 л',
-        image: '/static/images/lipton-peach.jpg',
+        image: '/static/images/lipton-peach.webp',
         badges: [],
         category: 'drinks',
         subcategory: 'tea'
@@ -778,7 +778,7 @@ const products = {
         description: 'Lipton Лимон 0,5 л',
         price: 35,
         volume: '0.5 л',
-        image: '/static/images/lipton-lemon.jpg',
+        image: '/static/images/lipton-lemon.webp',
         badges: [],
         category: 'drinks',
         subcategory: 'tea'
@@ -789,7 +789,7 @@ const products = {
         description: 'Lipton Зелений 0,5 л',
         price: 35,
         volume: '0.5 л',
-        image: '/static/images/lipton-green-tea.jpg',
+        image: '/static/images/lipton-green-tea.webp',
         badges: [],
         category: 'drinks',
         subcategory: 'tea'
@@ -798,15 +798,15 @@ const products = {
 
 // Sauces data
 const sauces = [
-    { id: 'garlic', name: 'Часниковий', price50g: 40, price100g: 70, image: '/static/images/sauce-ketchup.jpg' },
-    { id: 'spicy', name: 'Гострий', price50g: 40, price100g: 70, image: '/static/images/sauce-spicy.jpg' },
-    { id: 'curry', name: 'Карі', price50g: 40, price100g: 70, image: '/static/images/sauce-curry.jpg' },
-    { id: 'lingonberry', name: 'Брусничний', price50g: 40, price100g: 70, image: '/static/images/sauce-lingonberry.jpg' },
-    { id: 'tartar', name: 'Тартар', price50g: 40, price100g: 70, image: '/static/images/sauce-tartar.jpg' },
-    { id: 'signature', name: 'Фірмовий', price50g: 40, price100g: 70, image: '/static/images/sauce-signature.jpg' },
-    { id: 'cheese', name: 'Сирний', price50g: 40, price100g: 70, image: '/static/images/sauce-cheese.jpg' },
-    { id: 'mustard', name: 'Французька гірчиця', price50g: 40, price100g: 70, image: '/static/images/sauce-mustard.jpg' },
-    { id: 'sweet-chili', name: 'Солодкий чилі', price50g: 40, price100g: 70, image: '/static/images/sauce-mustard-correct.jpg' }
+    { id: 'garlic', name: 'Часниковий', price50g: 40, price100g: 70, image: '/static/images/sauce-ketchup.webp' },
+    { id: 'spicy', name: 'Гострий', price50g: 40, price100g: 70, image: '/static/images/sauce-spicy.webp' },
+    { id: 'curry', name: 'Карі', price50g: 40, price100g: 70, image: '/static/images/sauce-curry.webp' },
+    { id: 'lingonberry', name: 'Брусничний', price50g: 40, price100g: 70, image: '/static/images/sauce-lingonberry.webp' },
+    { id: 'tartar', name: 'Тартар', price50g: 40, price100g: 70, image: '/static/images/sauce-tartar.webp' },
+    { id: 'signature', name: 'Фірмовий', price50g: 40, price100g: 70, image: '/static/images/sauce-signature.webp' },
+    { id: 'cheese', name: 'Сирний', price50g: 40, price100g: 70, image: '/static/images/sauce-cheese.webp' },
+    { id: 'mustard', name: 'Французька гірчиця', price50g: 40, price100g: 70, image: '/static/images/sauce-mustard.webp' },
+    { id: 'sweet-chili', name: 'Солодкий чилі', price50g: 40, price100g: 70, image: '/static/images/sauce-mustard-correct.webp' }
 ];
 
 // Add quantity property to cart items
@@ -888,7 +888,7 @@ function closeCart() {
         document.body.style.overflow = '';
     }
     
-    // Скрываем форму оплаты при закрытии корзины
+    // Ховаємо форму оплати при закритті кошика
     document.getElementById('checkout-form').classList.remove('active');
 }
 
@@ -1906,7 +1906,7 @@ function addUnitLabelsToProductCards() {
                     existingLabel.remove();
                 }
 
-                // Получаем id товара, чтобы взять его unitWeight
+                // Отримуємо id товару, щоб взяти його unitWeight
                 const onclick = card.getAttribute('onclick');
                 let weightText = 'За 100гр';
                 if (onclick) {
@@ -2229,26 +2229,23 @@ document.head.appendChild(style);
 
 
 function sendOrderToMessenger(messengerType) {
-    console.log("SEND ORDER TO MESSENGER:", messengerType);
-    console.log("CART:", cart);
-
     const name = document.getElementById("customer-name").value.trim();
     const surname = document.getElementById("customer-surname").value.trim();
     const phone = document.getElementById("customer-phone").value.trim();
 
-    // Проверяем поля
+    // Перевіряємо контактні поля
     if (!name || !surname || !phone) {
         alert("Будь ласка, заповніть усі контактні поля.");
         return;
     }
 
-    // Проверяем корзину
+    // Перевіряємо кошик
     if (cart.length === 0) {
         alert("Ваш кошик порожній.");
         return;
     }
 
-    // Получаем данные доставки
+    // Отримуємо дані доставки
     const deliveryMethod = document.querySelector('.toggle-group[data-group="delivery-method"] .toggle-btn.active').dataset.value;
     let deliveryInfo = "";
     
@@ -2278,7 +2275,7 @@ function sendOrderToMessenger(messengerType) {
         deliveryInfo += `Адреса: м. Чернівці, вул. Південно-Кільцева, 45А\n`;
     }
 
-    // Получаем данные времени доставки
+    // Отримуємо дані часу доставки
     const deliveryTime = document.querySelector('.toggle-group[data-group="delivery-time"] .toggle-btn.active').dataset.value;
     let timeInfo = "";
     
@@ -2296,7 +2293,7 @@ function sendOrderToMessenger(messengerType) {
         timeInfo = `Час: ${date} о ${timeValue}\n`;
     }
 
-    // Получаем данные оплаты
+    // Отримуємо дані оплати
     const paymentMethod = document.querySelector('.toggle-group[data-group="payment-method"] .toggle-btn.active').dataset.value;
     let paymentInfo = "";
     
@@ -2314,18 +2311,16 @@ function sendOrderToMessenger(messengerType) {
         paymentInfo = "Оплата: Через термінал\n";
     }
 
-    // Получаем комментарий
+    // Отримуємо коментар
     const comment = document.getElementById("comment-field").value.trim();
     let commentInfo = "";
     if (comment) {
         commentInfo = `Коментар: ${comment}\n`;
     }
 
-    // Создаём список заказа
+    // Створюємо список замовлення
     let orderText = "";
     let total = 0;
-
-    console.log(cart);
 
     cart.forEach(item => {
 
@@ -2355,7 +2350,7 @@ function sendOrderToMessenger(messengerType) {
         total += itemTotal;
 });
 
-    // Формируем сообщение
+    // Формуємо повідомлення
     const message =
 `Нове замовлення
 
@@ -2373,57 +2368,60 @@ ${commentInfo}
 ${orderText}
 💰 Разом: ${total} грн`;
 
+    let orderUrl = null;
+
     // Telegram
     if (messengerType === "telegram") {
         // Check message length to avoid 400 error
         const maxLength = 3500; // Safe limit for Telegram URLs
         let finalMessage = message;
-        
+
         if (message.length > maxLength) {
             // Truncate the order text if too long
             const headerLength = message.indexOf('🛒 Замовлення:');
             const footer = `\n💰 Разом: ${total} грн`;
             const availableSpace = maxLength - headerLength - footer.length - 50; // 50 for safety
-            
+
             if (availableSpace > 100) {
-                finalMessage = message.substring(0, headerLength) + 
-                    '🛒 Замовлення:\n' + 
-                    orderText.substring(0, availableSpace) + 
-                    '...\n(Замовлення скорочено через обмеження)\n' + 
+                finalMessage = message.substring(0, headerLength) +
+                    '🛒 Замовлення:\n' +
+                    orderText.substring(0, availableSpace) +
+                    '...\n(Замовлення скорочено через обмеження)\n' +
                     footer;
             } else {
                 finalMessage = message.substring(0, maxLength - 50) + '...';
             }
         }
 
-        const telegramUrl =
+        orderUrl =
             "https://t.me/shahlk_cv?text=" +
             encodeURIComponent(finalMessage);
 
-        // Use direct location change for mobile devices to avoid popup blocking
-        if (/iPhone|iPad|iPod|Android/i.test(navigator.userAgent)) {
-            window.location.href = telegramUrl;
-        } else {
-            window.open(telegramUrl, "_blank");
-        }
-
     // WhatsApp
     } else if (messengerType === "whatsapp") {
-
         const restaurantPhone = "380996615777";
 
-        const whatsappUrl =
+        orderUrl =
             "https://wa.me/" +
             restaurantPhone +
             "?text=" +
             encodeURIComponent(message);
+    }
 
-        // Use direct location change for mobile devices to avoid popup blocking
-        if (/iPhone|iPad|iPod|Android/i.test(navigator.userAgent)) {
-            window.location.href = whatsappUrl;
-        } else {
-            window.open(whatsappUrl, "_blank");
-        }
+    if (!orderUrl) return;
+
+    // Очищаємо кошик ДО переходу — на мобільних location.href одразу йде зі сторінки
+    cart = [];
+    saveCart();
+    updateCartUI();
+    updateCardQuantities();
+    closeCart();
+
+    // Use direct location change for mobile devices to avoid popup blocking
+    if (/iPhone|iPad|iPod|Android/i.test(navigator.userAgent)) {
+        window.location.href = orderUrl;
+    } else {
+        window.open(orderUrl, "_blank");
     }
 }
 
@@ -2442,43 +2440,15 @@ function confirmOrder() {
         return;
     }
 
-    const messenger = document.querySelector('input[name="messenger"]:checked');
-    if (!messenger) {
+    if (!selectedMessenger) {
         alert("Будь ласка, оберіть спосіб зв'язку (Telegram або WhatsApp).");
         return;
     }
 
-    sendOrderToMessenger(messenger.value);
-
-    // Clear cart after successful order
-    cart = [];
-    saveCart();
-    updateCartUI();
-    updateCardQuantities();
+    sendOrderToMessenger(selectedMessenger);
 }
 
 function getItemPrice(item) {
-
-    // Если это соус
-    if (item.type === "sauce") {
-        return Number(item.price);
-    }
-
-    if (item.category === "box") {
-        return Number(item.price);
-    }
-
-    // Если это сет
-    if (item.category === "sets") {
-        return Number(item.price);
-    }
-
-    // Если это напій (сік, квас, мохіто)
-    if (item.category === "drinks" || item.category === "draft") {
-        return Number(item.price);
-    }
-
-    // Для всіх інших товарів використовуємо збережену ціну
     return Number(item.price);
 }
 
@@ -2495,7 +2465,7 @@ function setupDateSelectDisplay(inputId, displayId, wrapperId, formatFn, placeho
     const input = document.getElementById(inputId);
     const display = document.getElementById(displayId);
     const wrapper = document.getElementById(wrapperId);
-    if (!input || !display || !wrapper) return; // защита от отсутствующих элементов
+    if (!input || !display || !wrapper) return; // захист від відсутніх елементів
 
     function update() {
         if (input.value) {
@@ -2681,7 +2651,42 @@ document.addEventListener('DOMContentLoaded', function () {
             if (cashRow) cashRow.style.display = isCash ? 'flex' : 'none';
         });
     });
+
+    // Delivery method toggle (courier / pickup)
+    const deliveryMethodButtons = document.querySelectorAll('#cart-drawer .toggle-group[data-group="delivery-method"] .toggle-btn');
+    deliveryMethodButtons.forEach(btn => {
+        btn.addEventListener('click', () => {
+            deliveryMethodButtons.forEach(b => b.classList.remove('active'));
+            btn.classList.add('active');
+
+            const isCourier = btn.dataset.value === 'courier';
+            const addressFields = document.getElementById('delivery-address-fields');
+            const pickupInfo = document.getElementById('pickup-address-info');
+            if (addressFields) addressFields.style.display = isCourier ? 'flex' : 'none';
+            if (pickupInfo) pickupInfo.style.display = isCourier ? 'none' : 'block';
+        });
+    });
+
+    // Delivery time toggle (asap / scheduled)
+    const deliveryTimeButtons = document.querySelectorAll('#cart-drawer .toggle-group[data-group="delivery-time"] .toggle-btn');
+    deliveryTimeButtons.forEach(btn => {
+        btn.addEventListener('click', () => {
+            deliveryTimeButtons.forEach(b => b.classList.remove('active'));
+            btn.classList.add('active');
+
+            const fields = document.getElementById('scheduled-time-fields');
+            if (fields) fields.style.display = btn.dataset.value === 'scheduled' ? 'block' : 'none';
+        });
+    });
 });
+
+function toggleComment() {
+    const commentField = document.getElementById('comment-field');
+    const toggle = document.getElementById('add-comment-toggle');
+    if (commentField && toggle) {
+        commentField.style.display = toggle.checked ? 'block' : 'none';
+    }
+}
 
 function selectMessenger(type, btnEl) {
     selectedMessenger = type;

@@ -1,10 +1,14 @@
 {% extends "base.html" %}
 {% block title %}Шашличний Двір - Крафтовий гастро-проект{% endblock %}
 
+{% block head %}
+<link rel="preload" as="image" href="{{ url_for('static', filename='images/first-photo.webp') }}" fetchpriority="high">
+{% endblock %}
+
 {% block hero %}
 <section class="hero-fullscreen">
     <div class="hero-background">
-        <img src="{{ url_for('static', filename='images/first-photo.jfif') }}" alt="Background" class="hero-bg-image">
+        <img fetchpriority="high" decoding="async" src="{{ url_for('static', filename='images/first-photo.webp') }}" alt="Background" class="hero-bg-image">
     </div>
     <div class="hero-overlay"></div>
     <div class="hero-content">
@@ -92,7 +96,7 @@
             <!-- Set Card 1 -->
             <div class="product-card" data-category="sets" data-id="set-2-persons" onclick="openProductModal('set-2-persons')">
                 <div class="product-image">
-                    <img src="{{ url_for('static', filename='images/set-2NEW.jpg') }}" alt="Сет на 2 особи" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                    <img loading="lazy" decoding="async" src="{{ url_for('static', filename='images/set-2NEW.webp') }}" alt="Сет на 2 особи" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
                     <div class="product-image-placeholder" style="display:none;">🍖</div>
                     <div class="product-badges">
                         <span class="badge hit">Хіт вогню 🔥</span>
@@ -119,7 +123,7 @@
 
             <div class="product-card" data-category="sets" data-id="set-4-persons" onclick="openProductModal('set-4-persons')">
                 <div class="product-image">
-                    <img src="{{ url_for('static', filename='images/4-set.jpg') }}" alt="Сет на 4 особи" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                    <img loading="lazy" decoding="async" src="{{ url_for('static', filename='images/4-set.webp') }}" alt="Сет на 4 особи" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
                     <div class="product-image-placeholder" style="display:none;">🍖</div>
                     <div class="product-badges">
                         <span class="badge hit">Хіт вогню 🔥</span>
@@ -147,7 +151,7 @@
             <!-- Set Card 2 -->
             <div class="product-card" data-category="sets" data-id="set-6-persons" onclick="openProductModal('set-6-persons')">
                 <div class="product-image">
-                    <img src="{{ url_for('static', filename='images/set-6-NEW.jpg') }}" alt="Сет на 6 осіб" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                    <img loading="lazy" decoding="async" src="{{ url_for('static', filename='images/set-6-NEW.webp') }}" alt="Сет на 6 осіб" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
                     <div class="product-image-placeholder" style="display:none;">🍖</div>
                     <div class="product-badges">
                         <span class="badge popular">Популярний ⭐</span>
@@ -175,7 +179,7 @@
             <!-- Set Card 3 -->
             <div class="product-card" data-category="sets" data-id="set-10-persons" onclick="openProductModal('set-10-persons')">
                 <div class="product-image">
-                    <img src="{{ url_for('static', filename='images/set-10 NEW.JPG') }}" alt="Сет на 10 осіб" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                    <img loading="lazy" decoding="async" src="{{ url_for('static', filename='images/set-10 NEW.webp') }}" alt="Сет на 10 осіб" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
                     <div class="product-image-placeholder" style="display:none;">🍖</div>
                     <div class="product-badges">
                         <span class="badge new">Новинка</span>
@@ -203,7 +207,7 @@
             <!-- Box Card 1 -->
             <div class="product-card" data-category="box" data-id="box-pork" onclick="openProductModal('box-pork')">
                 <div class="product-image">
-                    <img src="{{ url_for('static', filename='images/pig-box-shahluk.jpg') }}" alt="Бокс із шашликом зі свиного ошийка" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                    <img loading="lazy" decoding="async" src="{{ url_for('static', filename='images/pig-box-shahluk.webp') }}" alt="Бокс із шашликом зі свиного ошийка" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
                     <div class="product-image-placeholder" style="display:none;">🍖</div>
                     <div class="product-badges">
                         <span class="badge hit">Хіт вогню 🔥</span>
@@ -231,7 +235,7 @@
             <!-- Box Card 2 -->
             <div class="product-card" data-category="box" data-id="box-sausages" onclick="openProductModal('box-sausages')">
                 <div class="product-image">
-                    <img src="{{ url_for('static', filename='images/sosiski-box.jpg') }}" alt="Бокс із ковбасками" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                    <img loading="lazy" decoding="async" src="{{ url_for('static', filename='images/sosiski-box.webp') }}" alt="Бокс із ковбасками" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
                     <div class="product-image-placeholder" style="display:none;">🥓</div>
                     <div class="product-badges">
                         <span class="badge popular">Популярний ⭐</span>
@@ -259,7 +263,7 @@
             <!-- Box Card 3 -->
             <div class="product-card" data-category="box" data-id="box-chicken" onclick="openProductModal('box-chicken')">
                 <div class="product-image">
-                    <img src="{{ url_for('static', filename='images/chicken-box.jpg') }}" alt="Бокс із курячим шашликом" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                    <img loading="lazy" decoding="async" src="{{ url_for('static', filename='images/chicken-box.webp') }}" alt="Бокс із курячим шашликом" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
                     <div class="product-image-placeholder" style="display:none;">🍗</div>
                     <div class="product-badges">
                         <span class="badge new">Новинка</span>
@@ -287,7 +291,7 @@
             <!-- Box Card 4 -->
             <div class="product-card" data-category="box" data-id="box-ribs" onclick="openProductModal('box-ribs')">
                 <div class="product-image">
-                    <img src="{{ url_for('static', filename='images/box-rebra2.jpg') }}" alt="Бокс з реберцями" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                    <img loading="lazy" decoding="async" src="{{ url_for('static', filename='images/box-rebra2.webp') }}" alt="Бокс з реберцями" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
                     <div class="product-image-placeholder" style="display:none;">🍖</div>
                     <div class="product-badges">
                         <span class="badge popular">Популярний ⭐</span>
@@ -315,7 +319,7 @@
             <!-- Product Card 1 -->
             <div class="product-card" data-category="shashlik" data-id="pork-neck" onclick="openProductModal('pork-neck')">
                 <div class="product-image">
-                    <img src="{{ url_for('static', filename='images/svunnuy-oshuyok.jpg') }}" alt="Шашлик зі свинного ошийка" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                    <img loading="lazy" decoding="async" src="{{ url_for('static', filename='images/svunnuy-oshuyok.webp') }}" alt="Шашлик зі свинного ошийка" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
                     <div class="product-image-placeholder" style="display:none;">🍖</div>
                     <div class="product-badges">
                         <span class="badge hit">Хіт вогню 🔥</span>
@@ -343,7 +347,7 @@
             <!-- Product Card 2 -->
             <div class="product-card" data-category="shashlik" data-id="chicken-fillet" onclick="openProductModal('chicken-fillet')">
                 <div class="product-image">
-                    <img src="{{ url_for('static', filename='images/chicken-shahluk.jpg') }}" alt="Шашлик з філе курячого" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                    <img loading="lazy" decoding="async" src="{{ url_for('static', filename='images/chicken-shahluk.webp') }}" alt="Шашлик з філе курячого" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
                     <div class="product-image-placeholder" style="display:none;">🍗</div>
                 </div>
                 <div class="product-info product-info-new">
@@ -368,7 +372,7 @@
             <!-- Product Card 3 -->
             <div class="product-card" data-category="shashlik" onclick="openProductModal('chicken-thigh')">
                 <div class="product-image">
-                    <img src="{{ url_for('static', filename='images/chicken-thigh.jpg') }}" alt="Шашлик з стегна курячого" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                    <img loading="lazy" decoding="async" src="{{ url_for('static', filename='images/chicken-thigh.webp') }}" alt="Шашлик з стегна курячого" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
                     <div class="product-image-placeholder" style="display:none;">🍗</div>
                 </div>
                 <div class="product-info product-info-new">
@@ -393,7 +397,7 @@
             <!-- Product Card 5 -->
             <div class="product-card" data-category="shashlik" onclick="openProductModal('pork-ribs')">
                 <div class="product-image">
-                    <img src="{{ url_for('static', filename='images/rebra-svuni.jpg') }}" alt="Ребра свинні" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                    <img loading="lazy" decoding="async" src="{{ url_for('static', filename='images/rebra-svuni.webp') }}" alt="Ребра свинні" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
                     <div class="product-image-placeholder" style="display:none;">🍖</div>
                     <div class="product-badges">
                         <span class="badge popular">Популярний ⭐</span>
@@ -421,7 +425,7 @@
             <!-- Product Card 7 - Костиця -->
             <div class="product-card" data-category="shashlik" onclick="openProductModal('pork-chop')">
                 <div class="product-image">
-                    <img src="{{ url_for('static', filename='images/kostutsya.jpg') }}" alt="Костиця" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                    <img loading="lazy" decoding="async" src="{{ url_for('static', filename='images/kostutsya.webp') }}" alt="Костиця" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
                     <div class="product-image-placeholder" style="display:none;">🍖</div>
                 </div>
                 <div class="product-info product-info-new">
@@ -446,7 +450,7 @@
             <!-- Product Card 8 - Ковбаски гриль -->
             <div class="product-card" data-category="shashlik" onclick="openProductModal('grill-sausages')">
                 <div class="product-image">
-                    <img src="{{ url_for('static', filename='images/kovbasku.jpg') }}" alt="Ковбаски гриль" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                    <img loading="lazy" decoding="async" src="{{ url_for('static', filename='images/kovbasku.webp') }}" alt="Ковбаски гриль" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
                     <div class="product-image-placeholder" style="display:none;">🥓</div>
                 </div>
                 <div class="product-info product-info-new">
@@ -471,7 +475,7 @@
             <!-- Product Card 9 -->
             <div class="product-card" data-category="sides" onclick="openProductModal('grilled-vegetables')">
                 <div class="product-image">
-                    <img src="{{ url_for('static', filename='images/ovoshi-pecheni.jpg') }}" alt="Овочі печені" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                    <img loading="lazy" decoding="async" src="{{ url_for('static', filename='images/ovoshi-pecheni.webp') }}" alt="Овочі печені" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
                     <div class="product-image-placeholder" style="display:none;">🥗</div>
                     <div class="product-badges">
                         <span class="badge veg">Веган 🌱</span>
@@ -501,7 +505,7 @@
             <!-- Product Card 10 -->
             <div class="product-card" data-category="sides" onclick="openProductModal('baked-potatoes')">
                 <div class="product-image">
-                    <img src="{{ url_for('static', filename='images/potato.jpg') }}" alt="Картопля печена" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                    <img loading="lazy" decoding="async" src="{{ url_for('static', filename='images/potato.webp') }}" alt="Картопля печена" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
                     <div class="product-image-placeholder" style="display:none;">🥔</div>
 
                 </div>
@@ -528,7 +532,7 @@
             <!-- Product Card 11 -->
             <div class="product-card" data-category="sides" onclick="openProductModal('marinated-onions')">
                 <div class="product-image">
-                    <img src="{{ url_for('static', filename='images/tsibylya-marynovana.jpg') }}" alt="Цибуля маринована" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                    <img loading="lazy" decoding="async" src="{{ url_for('static', filename='images/tsibylya-marynovana.webp') }}" alt="Цибуля маринована" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
                     <div class="product-image-placeholder" style="display:none;">🧅</div>
 
                 </div>
@@ -554,7 +558,7 @@
 
             <div class="product-card" data-category="sides" onclick="openProductModal('lavash-uwu')">
                 <div class="product-image">
-                    <img src="{{ url_for('static', filename='images/lavash-NEW.jpg') }}" alt="Вірменський лаваш" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                    <img loading="lazy" decoding="async" src="{{ url_for('static', filename='images/lavash-NEW.webp') }}" alt="Вірменський лаваш" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
                     <div class="product-image-placeholder" style="display:none;">🥔</div>
                 </div>
                 <div class="product-info product-info-new">
@@ -578,7 +582,7 @@
             <!-- Product Card 12 - Овочі гриль -->
             <div class="product-card" data-category="grill" onclick="openProductModal('bell-pepper')">
                 <div class="product-image">
-                    <img src="{{ url_for('static', filename='images/pertsi.jpg') }}" alt="Болгарський перець" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                    <img loading="lazy" decoding="async" src="{{ url_for('static', filename='images/pertsi.webp') }}" alt="Болгарський перець" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
                     <div class="product-image-placeholder" style="display:none;">🫑</div>
                     <div class="product-badges">
                         <span class="badge veg">Веган 🌱</span>
@@ -607,7 +611,7 @@
             <!-- Product Card 13 -->
             <div class="product-card" data-category="grill" onclick="openProductModal('mushrooms')">
                 <div class="product-image">
-                    <img src="{{ url_for('static', filename='images/mushroom.jpg') }}" alt="Шампіньйони" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                    <img loading="lazy" decoding="async" src="{{ url_for('static', filename='images/mushroom.webp') }}" alt="Шампіньйони" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
                     <div class="product-image-placeholder" style="display:none;">🍄</div>
                     <div class="product-badges">
                         <span class="badge veg">Веган 🌱</span>
@@ -637,7 +641,7 @@
             <!-- Product Card 14 -->
             <div class="product-card" data-category="grill" onclick="openProductModal('zucchini')">
                 <div class="product-image">
-                    <img src="{{ url_for('static', filename='images/kabachki.jpg') }}" alt="Кабачок" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                    <img loading="lazy" decoding="async" src="{{ url_for('static', filename='images/kabachki.webp') }}" alt="Кабачок" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
                     <div class="product-image-placeholder" style="display:none;">🥒</div>
                     <div class="product-badges">
                         <span class="badge veg">Веган 🌱</span>
@@ -667,7 +671,7 @@
             <!-- Product Card 15 -->
             <div class="product-card" data-category="grill" onclick="openProductModal('cherry-tomatoes')">
                 <div class="product-image">
-                    <img src="{{ url_for('static', filename='images/tomato.jpg') }}" alt="Чері помідори" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                    <img loading="lazy" decoding="async" src="{{ url_for('static', filename='images/tomato.webp') }}" alt="Чері помідори" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
                     <div class="product-image-placeholder" style="display:none;">🍅</div>
                     <div class="product-badges">
                         <span class="badge veg">Веган 🌱</span>
@@ -697,7 +701,7 @@
             <!-- Product Card 16 -->
             <div class="product-card" data-category="grill" onclick="openProductModal('corn')">
                 <div class="product-image">
-                    <img src="/static/images/corn.jpg" alt="Кукурудза" onerror="console.log('Image error for corn:', this.src); this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                    <img loading="lazy" decoding="async" src="/static/images/corn.webp" alt="Кукурудза" onerror="console.log('Image error for corn:', this.src); this.style.display='none'; this.nextElementSibling.style.display='flex';">
                     <div class="product-image-placeholder" style="display:none;">🌽</div>
                     <div class="product-badges">
                         <span class="badge veg">Веган 🌱</span>
@@ -737,7 +741,7 @@
             <!-- Sauce Card 1 -->
             <div class="product-card" data-category="sauces">
                 <div class="product-image">
-                    <img src="{{ url_for('static', filename='images/chasnikovii.jpg') }}" alt="Часниковий соус" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                    <img loading="lazy" decoding="async" src="{{ url_for('static', filename='images/chasnikovii.webp') }}" alt="Часниковий соус" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
                     <div class="product-image-placeholder" style="display:none;">🧄</div>
                 </div>
                 <div class="product-info product-info-new">
@@ -765,7 +769,7 @@
             <!-- Sauce Card 2 -->
             <div class="product-card" data-category="sauces">
                 <div class="product-image">
-                    <img src="{{ url_for('static', filename='images/sauce-spicy.jpg') }}" alt="Гострий соус" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                    <img loading="lazy" decoding="async" src="{{ url_for('static', filename='images/sauce-spicy.webp') }}" alt="Гострий соус" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
                     <div class="product-image-placeholder" style="display:none;">🌶️</div>
                 </div>
                 <div class="product-info product-info-new">
@@ -793,7 +797,7 @@
             <!-- Sauce Card 3 -->
             <div class="product-card" data-category="sauces">
                 <div class="product-image">
-                    <img src="{{ url_for('static', filename='images/sause-cury.jpg') }}" alt="Соус карі" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                    <img loading="lazy" decoding="async" src="{{ url_for('static', filename='images/sause-cury.webp') }}" alt="Соус карі" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
                     <div class="product-image-placeholder" style="display:none;">🍛</div>
                 </div>
                 <div class="product-info product-info-new">
@@ -821,7 +825,7 @@
             <!-- Sauce Card 4 -->
             <div class="product-card" data-category="sauces">
                 <div class="product-image">
-                    <img src="{{ url_for('static', filename='images/sauce-mustard.jpg') }}" alt="Брусничний соус" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                    <img loading="lazy" decoding="async" src="{{ url_for('static', filename='images/sauce-mustard.webp') }}" alt="Брусничний соус" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
                     <div class="product-image-placeholder" style="display:none;">🫐</div>
                 </div>
                 <div class="product-info product-info-new">
@@ -849,7 +853,7 @@
             <!-- Sauce Card 5 -->
             <div class="product-card" data-category="sauces">
                 <div class="product-image">
-                    <img src="{{ url_for('static', filename='images/sauce-tartar.jpg') }}" alt="Соус тартар" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                    <img loading="lazy" decoding="async" src="{{ url_for('static', filename='images/sauce-tartar.webp') }}" alt="Соус тартар" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
                     <div class="product-image-placeholder" style="display:none;">🥄</div>
                 </div>
                 <div class="product-info product-info-new">
@@ -877,7 +881,7 @@
             <!-- Sauce Card 6 -->
             <div class="product-card" data-category="sauces">
                 <div class="product-image">
-                    <img src="{{ url_for('static', filename='images/sauce-signature.jpg') }}" alt="Фірмовий соус" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                    <img loading="lazy" decoding="async" src="{{ url_for('static', filename='images/sauce-signature.webp') }}" alt="Фірмовий соус" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
                     <div class="product-image-placeholder" style="display:none;">⭐</div>
                 </div>
                 <div class="product-info product-info-new">
@@ -905,7 +909,7 @@
             <!-- Sauce Card 7 -->
             <div class="product-card" data-category="sauces">
                 <div class="product-image">
-                    <img src="{{ url_for('static', filename='images/sauce-mustard-correct.jpg') }}" alt="Сирний соус" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                    <img loading="lazy" decoding="async" src="{{ url_for('static', filename='images/sauce-mustard-correct.webp') }}" alt="Сирний соус" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
                     <div class="product-image-placeholder" style="display:none;">🧀</div>
                 </div>
                 <div class="product-info product-info-new">
@@ -933,7 +937,7 @@
             <!-- Sauce Card 8 -->
             <div class="product-card" data-category="sauces">
                 <div class="product-image">
-                    <img src="{{ url_for('static', filename='images/sauce-cheese.jpg') }}" alt="Французька гірчиця" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                    <img loading="lazy" decoding="async" src="{{ url_for('static', filename='images/sauce-cheese.webp') }}" alt="Французька гірчиця" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
                     <div class="product-image-placeholder" style="display:none;">🌾</div>
                 </div>
                 <div class="product-info product-info-new">
@@ -961,7 +965,7 @@
             <!-- Sauce Card 9 -->
             <div class="product-card" data-category="sauces">
                 <div class="product-image">
-                    <img src="{{ url_for('static', filename='images/sauce-curry.jpg') }}" alt="Солодкий чилі" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                    <img loading="lazy" decoding="async" src="{{ url_for('static', filename='images/sauce-curry.webp') }}" alt="Солодкий чилі" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
                     <div class="product-image-placeholder" style="display:none;">🌶️</div>
                 </div>
                 <div class="product-info product-info-new">
@@ -1017,7 +1021,7 @@
             <!-- Juice 1L Products -->
             <div class="product-card" data-category="drinks" data-subcategory="juices" onclick="openDrinkModal('cherry-juice-1l')">
                 <div class="product-image">
-                    <img src="{{ url_for('static', filename='images/cherry-1L.jpg') }}" alt="Вишневий сік" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                    <img loading="lazy" decoding="async" src="{{ url_for('static', filename='images/cherry-1L.webp') }}" alt="Вишневий сік" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
                     <div class="product-image-placeholder" style="display:none;">🍒</div>
                 </div>
                 <div class="product-info product-info-new">
@@ -1040,7 +1044,7 @@
             
             <div class="product-card" data-category="drinks" data-subcategory="juices" onclick="openDrinkModal('multifruit-juice-1l')">
                 <div class="product-image">
-                    <img src="{{ url_for('static', filename='images/multi-1L.jpg') }}" alt="Мульти фрукт сік" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                    <img loading="lazy" decoding="async" src="{{ url_for('static', filename='images/multi-1L.webp') }}" alt="Мульти фрукт сік" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
                     <div class="product-image-placeholder" style="display:none;">🍎</div>
                 </div>
                 <div class="product-info product-info-new">
@@ -1063,7 +1067,7 @@
             
             <div class="product-card" data-category="drinks" data-subcategory="juices" onclick="openDrinkModal('tomato-juice-1l')">
                 <div class="product-image">
-                    <img src="{{ url_for('static', filename='images/tomato-1L.jpg') }}" alt="Томатний сік" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                    <img loading="lazy" decoding="async" src="{{ url_for('static', filename='images/tomato-1L.webp') }}" alt="Томатний сік" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
                     <div class="product-image-placeholder" style="display:none;">🍅</div>
                 </div>
                 <div class="product-info product-info-new">
@@ -1087,7 +1091,7 @@
             <!-- Juice 0.5L Products -->
             <div class="product-card" data-category="drinks" data-subcategory="juices" onclick="openDrinkModal('cherry-juice-05l')">
                 <div class="product-image">
-                    <img src="{{ url_for('static', filename='images/cherry-0.5.jpg') }}" alt="Вишневий сік" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                    <img loading="lazy" decoding="async" src="{{ url_for('static', filename='images/cherry-0.5.webp') }}" alt="Вишневий сік" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
                     <div class="product-image-placeholder" style="display:none;">🍒</div>
                 </div>
                 <div class="product-info product-info-new">
@@ -1110,7 +1114,7 @@
             
             <div class="product-card" data-category="drinks" data-subcategory="juices" onclick="openDrinkModal('multifruit-juice-05l')">
                 <div class="product-image">
-                    <img src="{{ url_for('static', filename='images/multi-0.5.jpg') }}" alt="Мульти фрукт сік" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                    <img loading="lazy" decoding="async" src="{{ url_for('static', filename='images/multi-0.5.webp') }}" alt="Мульти фрукт сік" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
                     <div class="product-image-placeholder" style="display:none;">🍎</div>
                 </div>
                 <div class="product-info product-info-new">
@@ -1133,7 +1137,7 @@
             
             <div class="product-card" data-category="drinks" data-subcategory="juices" onclick="openDrinkModal('tomato-juice-05l')">
                 <div class="product-image">
-                    <img src="{{ url_for('static', filename='images/tomato-0.5.jpg') }}" alt="Томатний сік" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                    <img loading="lazy" decoding="async" src="{{ url_for('static', filename='images/tomato-0.5.webp') }}" alt="Томатний сік" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
                     <div class="product-image-placeholder" style="display:none;">🍅</div>
                 </div>
                 <div class="product-info product-info-new">
@@ -1157,7 +1161,7 @@
             <!-- Draft Drinks -->
             <div class="product-card" data-category="drinks" data-subcategory="draft" onclick="openDrinkModal('kvass-05l')">
                 <div class="product-image">
-                    <img src="{{ url_for('static', filename='images/kvas.jpg') }}" alt="Квас" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                    <img loading="lazy" decoding="async" src="{{ url_for('static', filename='images/kvas.webp') }}" alt="Квас" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
                     <div class="product-image-placeholder" style="display:none;">🍺</div>
                     <div class="product-badges">
                         <span class="badge popular">Популярний ⭐</span>
@@ -1183,7 +1187,7 @@
 
             <div class="product-card" data-category="drinks" data-subcategory="draft" onclick="openDrinkModal('kvass-1l')">
                 <div class="product-image">
-                    <img src="{{ url_for('static', filename='images/kvas.jpg') }}" alt="Квас" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                    <img loading="lazy" decoding="async" src="{{ url_for('static', filename='images/kvas.webp') }}" alt="Квас" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
                     <div class="product-image-placeholder" style="display:none;">🍺</div>
                     <div class="product-badges">
                         <span class="badge popular">Популярний ⭐</span>
@@ -1209,7 +1213,7 @@
 
             <div class="product-card" data-category="drinks" data-subcategory="draft" onclick="openDrinkModal('mojito-05l')">
                 <div class="product-image">
-                    <img src="{{ url_for('static', filename='images/moxito.jpg') }}" alt="Мохіто" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                    <img loading="lazy" decoding="async" src="{{ url_for('static', filename='images/moxito.webp') }}" alt="Мохіто" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
                     <div class="product-image-placeholder" style="display:none;">🍹</div>
                     <div class="product-badges">
                         <span class="badge hit">Хіт вогню 🔥</span>
@@ -1235,7 +1239,7 @@
 
             <div class="product-card" data-category="drinks" data-subcategory="draft" onclick="openDrinkModal('mojito-1l')">
                 <div class="product-image">
-                    <img src="{{ url_for('static', filename='images/moxito.jpg') }}" alt="Мохіто" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                    <img loading="lazy" decoding="async" src="{{ url_for('static', filename='images/moxito.webp') }}" alt="Мохіто" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
                     <div class="product-image-placeholder" style="display:none;">🍹</div>
                     <div class="product-badges">
                         <span class="badge hit">Хіт вогню 🔥</span>
@@ -1262,7 +1266,7 @@
             <!-- Coca-Cola Products -->
             <div class="product-card" data-category="drinks" data-subcategory="carbonated" onclick="openDrinkModal('cola-zero-05l')">
                 <div class="product-image">
-                    <img src="{{ url_for('static', filename='images/cola-zero.jpg') }}" alt="Кола Zero" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                    <img loading="lazy" decoding="async" src="{{ url_for('static', filename='images/cola-zero.webp') }}" alt="Кола Zero" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
                     <div class="product-image-placeholder" style="display:none;">🥤</div>
                 </div>
                 <div class="product-info product-info-new">
@@ -1285,7 +1289,7 @@
 
             <div class="product-card" data-category="drinks" data-subcategory="carbonated" onclick="openDrinkModal('cola-05l')">
                 <div class="product-image">
-                    <img src="{{ url_for('static', filename='images/cola-0.5.jpg') }}" alt="Кола" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                    <img loading="lazy" decoding="async" src="{{ url_for('static', filename='images/cola-0.5.webp') }}" alt="Кола" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
                     <div class="product-image-placeholder" style="display:none;">🥤</div>
                 </div>
                 <div class="product-info product-info-new">
@@ -1308,7 +1312,7 @@
 
             <div class="product-card" data-category="drinks" data-subcategory="carbonated" onclick="openDrinkModal('cola-125l')">
                 <div class="product-image">
-                    <img src="{{ url_for('static', filename='images/cola-1.25.jpg') }}" alt="Кола" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                    <img loading="lazy" decoding="async" src="{{ url_for('static', filename='images/cola-1.25.webp') }}" alt="Кола" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
                     <div class="product-image-placeholder" style="display:none;">🥤</div>
                 </div>
                 <div class="product-info product-info-new">
@@ -1332,7 +1336,7 @@
             <!-- Pepsi Products -->
             <div class="product-card" data-category="drinks" data-subcategory="carbonated" onclick="openDrinkModal('pepsi-05l')">
                 <div class="product-image">
-                    <img src="{{ url_for('static', filename='images/pepsi-0.5.jpg') }}" alt="Пепсі" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                    <img loading="lazy" decoding="async" src="{{ url_for('static', filename='images/pepsi-0.5.webp') }}" alt="Пепсі" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
                     <div class="product-image-placeholder" style="display:none;">🥤</div>
                 </div>
                 <div class="product-info product-info-new">
@@ -1355,7 +1359,7 @@
 
             <div class="product-card" data-category="drinks" data-subcategory="carbonated" onclick="openDrinkModal('pepsi-07l')">
                 <div class="product-image">
-                    <img src="{{ url_for('static', filename='images/pepsi-0.75.jpg') }}" alt="Пепсі" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                    <img loading="lazy" decoding="async" src="{{ url_for('static', filename='images/pepsi-0.75.webp') }}" alt="Пепсі" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
                     <div class="product-image-placeholder" style="display:none;">🥤</div>
                 </div>
                 <div class="product-info product-info-new">
@@ -1378,7 +1382,7 @@
 
             <div class="product-card" data-category="drinks" data-subcategory="carbonated" onclick="openDrinkModal('pepsi-125l')">
                 <div class="product-image">
-                    <img src="{{ url_for('static', filename='images/pepsi-1.25L.jpg') }}" alt="Пепсі" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                    <img loading="lazy" decoding="async" src="{{ url_for('static', filename='images/pepsi-1.25L.webp') }}" alt="Пепсі" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
                     <div class="product-image-placeholder" style="display:none;">🥤</div>
                 </div>
                 <div class="product-info product-info-new">
@@ -1401,7 +1405,7 @@
 
             <div class="product-card" data-category="drinks" data-subcategory="carbonated" onclick="openDrinkModal('pepsi-03l-glass')">
                 <div class="product-image">
-                    <img src="{{ url_for('static', filename='images/pepsi-glass.jpg') }}" alt="Пепсі" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                    <img loading="lazy" decoding="async" src="{{ url_for('static', filename='images/pepsi-glass.webp') }}" alt="Пепсі" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
                     <div class="product-image-placeholder" style="display:none;">🥤</div>
                 </div>
                 <div class="product-info product-info-new">
@@ -1425,7 +1429,7 @@
             <!-- Lipton Tea Products -->
             <div class="product-card" data-category="drinks" data-subcategory="tea" onclick="openDrinkModal('lipton-peach')">
                 <div class="product-image">
-                    <img src="{{ url_for('static', filename='images/lipton-peach.jpg') }}" alt="Холодний чай Lipton" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                    <img loading="lazy" decoding="async" src="{{ url_for('static', filename='images/lipton-peach.webp') }}" alt="Холодний чай Lipton" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
                     <div class="product-image-placeholder" style="display:none;">🍑</div>
                 </div>
                 <div class="product-info product-info-new">
@@ -1448,7 +1452,7 @@
 
             <div class="product-card" data-category="drinks" data-subcategory="tea" onclick="openDrinkModal('lipton-lemon')">
                 <div class="product-image">
-                    <img src="{{ url_for('static', filename='images/lipton-lemon.jpg') }}" alt="Холодний чай Lipton" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                    <img loading="lazy" decoding="async" src="{{ url_for('static', filename='images/lipton-lemon.webp') }}" alt="Холодний чай Lipton" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
                     <div class="product-image-placeholder" style="display:none;">🍋</div>
                 </div>
                 <div class="product-info product-info-new">
@@ -1471,7 +1475,7 @@
 
             <div class="product-card" data-category="drinks" data-subcategory="tea" onclick="openDrinkModal('lipton-green')">
                 <div class="product-image">
-                    <img src="{{ url_for('static', filename='images/lipton-green-tea.jpg') }}" alt="Холодний чай Lipton" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                    <img loading="lazy" decoding="async" src="{{ url_for('static', filename='images/lipton-green-tea.webp') }}" alt="Холодний чай Lipton" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
                     <div class="product-image-placeholder" style="display:none;">🍵</div>
                 </div>
                 <div class="product-info product-info-new">

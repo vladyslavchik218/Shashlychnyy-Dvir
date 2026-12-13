@@ -1030,7 +1030,7 @@ function createBasketItem(item, index) {
     let itemPrice = item.price || 0;
 
     // Get image - use item.image or fallback to placeholder
-    let imageUrl = item.image || '/static/images/placeholder.jpg';
+    let imageUrl = item.image || '/static/images/placeholder.webp';
 
     // Calculate item total
     const itemTotal = Math.round(itemPrice * item.quantity);
@@ -1053,7 +1053,7 @@ function createBasketItem(item, index) {
     // Always show image with fallback
     const imageHtml = `
         <div class="basket-item-image">
-            <img src="${imageUrl}" alt="${item.name}" onerror="this.src='/static/images/placeholder.jpg';">
+            <img src="${imageUrl}" alt="${item.name}" onerror="this.src='/static/images/placeholder.webp';">
         </div>`;
 
     itemDiv.innerHTML = `
@@ -1187,30 +1187,30 @@ function closeCheckoutModal() {
 }
 
 function getItemPrice(item) {
-    // Если это соус
+    // Якщо це соус
     if (item.type === "sauce") {
         return Number(item.price);
     }
 
-    // Если это сет
+    // Якщо це сет
     if (item.category === "sets") {
         return Number(item.price);
     }
 
-    // Если это бокс
+    // Якщо це бокс
     if (item.category === "box") {
         return Number(item.price);
     }
 
-    // Если это напій (сік, квас, мохіто)
+    // Якщо це напій (сік, квас, мохіто)
     if (item.category === "drinks" || item.category === "draft") {
         return Number(item.price);
     }
 
-    // Если это обычное блюдо
+    // Якщо це звичайна страва
     let price = (Number(item.pricePer100g) * Number(item.weight)) / 100;
 
-    // Добавляем соусы к блюду
+    // Додаємо соуси до страви
     if (item.sauces && item.sauces.length > 0) {
         price += item.sauces.reduce((sum, sauce) => {
             const saucePrice = sauce.selectedPrice ? Number(sauce.selectedPrice) : Number(sauce.price50g);
@@ -1226,13 +1226,13 @@ function confirmOrder() {
     const surname = document.getElementById("customer-surname").value.trim();
     const phone = document.getElementById("customer-phone").value.trim();
 
-    // Проверяем поля
+    // Перевіряємо поля
     if (!name || !surname || !phone) {
         alert("Будь ласка, заповніть усі поля.");
         return;
     }
 
-    // Проверяем выбранный мессенджер
+    // Перевіряємо вибраний месенджер
     const messenger = document.querySelector('input[name="messenger"]:checked');
 
     if (!messenger) {
@@ -1240,7 +1240,7 @@ function confirmOrder() {
         return;
     }
 
-    // Проверяем корзину
+    // Перевіряємо кошик
     if (basketCart.length === 0) {
         alert("Ваш кошик порожній.");
         return;
@@ -1315,7 +1315,7 @@ function confirmOrder() {
         paymentInfo = '💳 Оплата карткою';
     }
 
-    // Создаём список заказа
+    // Створюємо список замовлення
     let orderText = "";
     let total = 0;
 
@@ -1348,7 +1348,7 @@ function confirmOrder() {
         total += itemTotal;
     });
 
-    // Формируем сообщение
+    // Формуємо повідомлення
     let message =
 `Нове замовлення
 
@@ -1369,6 +1369,12 @@ function confirmOrder() {
 🛒 Замовлення:
 ${orderText}
 💰 Разом: ${total} грн`;
+
+    // Очищаємо кошик ДО переходу — на мобільних location.href одразу йде зі сторінки
+    basketCart = [];
+    saveCart();
+    renderBasket();
+    closeCheckoutModal();
 
     // Telegram
     if (messenger.value === "telegram") {
@@ -1420,13 +1426,7 @@ ${orderText}
         }
     }
 
-    // Очищаем корзину после успешного заказа
-    basketCart = [];
-    saveCart();
-    renderBasket();
-    closeCheckoutModal();
-
-    alert('Замовлення відправлено! Дякуємо за замовлення!');
+    alert('Замовлення надіслано! Дякуємо за замовлення!');
 }
 
 // Initialize on page load
@@ -1442,8 +1442,7 @@ document.addEventListener('DOMContentLoaded', function() {
         basketPage.style.textAlign = 'center';
     }
 
-    // Always load from localStorage first to ensure latest data
-    // Always load from localStorage first to ensure latest data
+    // Завжди завантажуємо з localStorage, щоб отримати актуальні дані
     basketCart = JSON.parse(localStorage.getItem('cart')) || [];
     
     // Sync with main cart if it exists (after we load from localStorage)
